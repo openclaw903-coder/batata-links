@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Batata — Redirecting…</title>
+<script>
+  // GitHub Pages serves this file for any unknown path under order.batatapakistan.com.
+  // ROS QR codes point at /review/branch/r-... and /r/r-... which the static site
+  // does not have, so redirect them to the right live destination.
+  (function () {
+    var path = window.location.pathname || "";
+    if (path.indexOf("/review/") === 0) {
+      // Customer Review QR -> straight to Google Review.
+      window.location.replace("https://g.page/r/CdjOIU1x_Wu3EAE/review");
+    } else {
+      // Scan & Connect QR and anything else -> social links page.
+      window.location.replace("/");
+    }
+  })();
+</script>
+</head>
+<body>
+<p>Redirecting… If nothing happens, <a href="/">tap here to open the Batata page</a>.</p>
+</body>
+</html>
